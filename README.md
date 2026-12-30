@@ -19,6 +19,13 @@
 | **[Clearline](https://github.com/divyaanshkumar24/Clearline)** | AI-assisted call compliance auditing and coaching — a Next.js frontend and FastAPI backend (transcription, pyannote.audio diarization, LLM recommendations) combined into one pipeline that lands on a compliance/coaching report, not one opaque call. |
 | **[Conductor](https://github.com/divyaanshkumar24/Dc-conductor)** | A distributed job scheduler — jobs get decomposed and bin-packed across a fleet of Docker worker nodes with a Best-Fit-Decreasing algorithm, with execution streamed back live over WebSockets. |
 
+<p align="center">
+  <a href="https://github.com/divyaanshkumar24/Regulatory-Filing-Intelligence-Agent"><img src="assets/projects/regulatory-filing-agent.svg" width="49%" alt="Regulatory Filing Intelligence Agent: animated preview"></a>
+  <a href="https://github.com/divyaanshkumar24/stagechain"><img src="assets/projects/stagechain.svg" width="49%" alt="stagechain: animated preview"></a>
+  <a href="https://github.com/divyaanshkumar24/Clearline"><img src="assets/projects/clearline.svg" width="49%" alt="Clearline: animated preview"></a>
+  <a href="https://github.com/divyaanshkumar24/Dc-conductor"><img src="assets/projects/conductor.svg" width="49%" alt="Conductor: animated preview"></a>
+</p>
+
 **Financial systems & applied AI**
 
 | Project | What it does |
@@ -28,6 +35,14 @@
 | **[SEC Filing Risk-Factor Diff Tracker](https://github.com/divyaanshkumar24/SEC-Filing-Risk-Factor-Diff-Tracker)** | Paragraph-level diff of a company's 10-K "Risk Factors" section across consecutive filings — additions and removals called out explicitly, never color alone. 35 companies, 174 filings, 346 precomputed diffs from real SEC EDGAR data. |
 | **[Public Company Red-Flag Screener](https://github.com/divyaanshkumar24/Public-Company-Red-Flag-Screener)** | Screens ~82 public companies' SEC EDGAR filings against 5 deterministic, methodology-cited earnings-quality red flags (Beneish M-Score components, Sloan accruals anomaly, auditor/related-party disclosure rules), with an optional BYOK LLM explanation layer. |
 | **[TradedataPipeline](https://github.com/divyaanshkumar24/TradedataPipeline)** | A synthetic securities lending/repo trade pipeline — FastAPI REST API, analytics layer, SQLAlchemy (SQLite/Postgres), Docker, CI. All data is synthetic; built to demonstrate the systems design, not real trading. |
+
+<p align="center">
+  <a href="https://github.com/divyaanshkumar24/event-driven-backtesting-engine"><img src="assets/projects/backtesting-engine.svg" width="49%" alt="Event-Driven Backtesting Engine: animated preview"></a>
+  <a href="https://github.com/divyaanshkumar24/ai-boom-lens"><img src="assets/projects/ai-boom-lens.svg" width="49%" alt="AI Boom Lens: animated preview"></a>
+  <a href="https://github.com/divyaanshkumar24/SEC-Filing-Risk-Factor-Diff-Tracker"><img src="assets/projects/sec-risk-diff.svg" width="49%" alt="SEC Filing Risk-Factor Diff Tracker: animated preview"></a>
+  <a href="https://github.com/divyaanshkumar24/Public-Company-Red-Flag-Screener"><img src="assets/projects/red-flag-screener.svg" width="49%" alt="Public Company Red-Flag Screener: animated preview"></a>
+  <a href="https://github.com/divyaanshkumar24/TradedataPipeline"><img src="assets/projects/tradedata-pipeline.svg" width="49%" alt="TradedataPipeline: animated preview"></a>
+</p>
 
 ---
 
@@ -84,7 +99,7 @@ Also shipped: **[Social Pal](https://github.com/divyaanshkumar24/social-autopilo
 </p>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=divyaanshkumar24&theme=github-dark&style=jet" width="100%" alt="A jet flying through my GitHub contribution graph">
+  <img src="assets/contribution-city.svg" width="100%" alt="Contribution city: my last year on GitHub as a night skyline, one building per day">
 </p>
 
 <p align="center">
