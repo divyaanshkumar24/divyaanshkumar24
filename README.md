@@ -69,7 +69,15 @@ Also shipped: **[Social Pal](https://github.com/divyaanshkumar24/social-autopilo
   <img src="https://img.shields.io/badge/pytest-0A9EDC?logo=pytest&logoColor=white" alt="pytest">
 </p>
 
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=divyaanshkumar24&theme=github-dark" width="100%" alt="Languages used across my GitHub repositories">
+</p>
+
 ### Activity
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=divyaanshkumar24&theme=github-dark" width="100%" alt="GitHub stats for divyaanshkumar24">
+</p>
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=divyaanshkumar24&theme=dark&hide_border=true&background=0D1117&stroke=24303C&ring=4F9DFF&fire=34D399&currStreakLabel=E6EDF3" alt="GitHub streak stats" width="48%">
